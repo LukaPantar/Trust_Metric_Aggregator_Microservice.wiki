@@ -1,4 +1,3 @@
-# Trust_Metric_Aggregator_Microservice
 
 This repository contains microservice for aggregating and sending any required data for trust calculation.
 
