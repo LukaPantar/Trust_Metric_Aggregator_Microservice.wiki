@@ -1,5 +1,6 @@
+## Overview
 
-This repository contains microservice for aggregating and sending any required data for trust calculation.
+**Trust Metric Aggreagor Microserice** repository contains microservice for aggregating and sending any required data for trust calculation.
 
 ## Architecture and used technology
 
